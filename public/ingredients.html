@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>食材库 - 美食小厨</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/cartoon.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <style>
+    .ingredient-card { text-align: center; padding: 20px 12px; }
+    .ingredient-card h3 { font-size: 1rem; margin-bottom: 4px; }
+    .ingredient-card p { font-size: 0.8rem; color: #666; }
+    .ingredient-card .emoji { animation-delay: calc(var(--i) * 0.2s); }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">🍳 美食小厨</a>
+    <a href="ingredients.html" class="active">食材库</a>
+    <a href="recipes.html">菜谱</a>
+    <a href="share.html">分享</a>
+  </nav>
+  <main>
+    <h1>🥦 食材库</h1>
+    <div class="tab-bar" id="tabs"></div>
+    <div class="grid" id="grid"></div>
+  </main>
+  <script src="js/ingredients.js"></script>
+</body>
+</html>

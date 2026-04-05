@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>美食分享 - 美食小厨</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/cartoon.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <style>
+    .feed { max-width: 600px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+    .post-card { padding: 20px; }
+    .post-img { width: 100%; border-radius: 12px; border: 2px solid var(--border); margin: 12px 0; object-fit: cover; max-height: 300px; }
+    .post-footer { display: flex; align-items: center; justify-content: space-between; margin-top: 10px; }
+    .post-time { font-size: 0.8rem; color: #aaa; }
+    .like-btn { background: none; border: 2px solid var(--border); border-radius: 20px; padding: 4px 14px; cursor: pointer; font-family: 'Nunito', sans-serif; font-weight: 700; font-size: 0.9rem; transition: background 0.2s; }
+    .like-btn:hover { background: #ffe0e0; }
+    .like-btn.liked { background: #ffe0e0; }
+    .empty { text-align: center; padding: 60px 0; color: #aaa; font-size: 1.1rem; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">🍳 美食小厨</a>
+    <a href="ingredients.html">食材库</a>
+    <a href="recipes.html">菜谱</a>
+    <a href="share.html" class="active">分享</a>
+  </nav>
+  <main>
+    <h1>📸 美食分享</h1>
+    <div class="feed" id="feed"><div class="empty">还没有分享，快来第一个吧！🍽️</div></div>
+  </main>
+
+  <button class="fab" onclick="openModal()">＋</button>
+
+  <div class="modal-overlay" id="overlay">
+    <div class="modal">
+      <h2>📝 分享我的美食</h2>
+      <textarea id="caption" placeholder="说说你做了什么好吃的..."></textarea>
+      <input type="file" id="imgInput" accept="image/*">
+      <div style="display:flex;gap:10px;margin-top:4px">
+        <button class="btn" onclick="submitPost()">发布</button>
+        <button class="btn btn-accent" onclick="closeModal()">取消</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/share.js"></script>
+</body>
+</html>

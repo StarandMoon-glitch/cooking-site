@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>菜谱 - 美食小厨</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/cartoon.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <style>
+    .recipe-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+    .recipe-card { cursor: pointer; }
+    .recipe-card .card { transition: transform 0.2s; }
+    .recipe-card .card:hover { transform: translateY(-4px); }
+    .recipe-header { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+    .recipe-header .emoji { font-size: 2.2rem; }
+    .recipe-header h2 { font-size: 1.1rem; }
+    .meta { display: flex; gap: 10px; font-size: 0.8rem; color: #888; margin-bottom: 12px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag { background: var(--accent); border-radius: 20px; padding: 2px 10px; font-size: 0.78rem; font-weight: 600; }
+
+    /* modal */
+    .recipe-modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 100; align-items: center; justify-content: center; }
+    .recipe-modal.open { display: flex; }
+    .recipe-modal .inner { background: var(--bg); border: 2.5px solid var(--border); border-radius: var(--radius); box-shadow: 6px 6px 0 var(--border); padding: 28px; width: 90%; max-width: 500px; max-height: 90vh; overflow-y: auto; }
+    .modal-title { font-size: 1.4rem; font-weight: 800; margin-bottom: 8px; }
+    .steps-container { margin-top: 16px; }
+    .step { display: flex; align-items: center; gap: 14px; padding: 12px 16px; border-radius: 14px; opacity: 0.4; transition: opacity 0.4s; }
+    .step.active { opacity: 1; background: #fff8e7; border: 2px solid var(--accent); }
+    .step.done { opacity: 0.65; }
+    .step-emoji { font-size: 1.8rem; min-width: 36px; text-align: center; }
+    .ctrl { display: flex; gap: 10px; margin-top: 20px; }
+    .close-btn { position: absolute; top: 12px; right: 16px; background: none; border: none; font-size: 1.4rem; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">🍳 美食小厨</a>
+    <a href="ingredients.html">食材库</a>
+    <a href="recipes.html" class="active">菜谱</a>
+    <a href="share.html">分享</a>
+  </nav>
+  <main>
+    <h1>📖 菜谱</h1>
+    <div class="recipe-list" id="recipeList"></div>
+  </main>
+
+  <div class="recipe-modal" id="modal">
+    <div class="inner" style="position:relative">
+      <button class="close-btn" onclick="closeModal()">✕</button>
+      <div class="modal-title" id="modalTitle"></div>
+      <div class="meta" id="modalMeta"></div>
+      <div><strong>食材：</strong><span id="modalIngredients"></span></div>
+      <div class="steps-container" id="stepsContainer"></div>
+      <div class="ctrl">
+        <button class="btn" onclick="startAnim()">▶ 开始演示</button>
+        <button class="btn btn-accent" onclick="resetAnim()">↺ 重置</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/recipes.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🍳 美食小厨</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/cartoon.css">
+  <style>
+    .hero { text-align: center; padding: 60px 20px; }
+    .hero .big-emoji { font-size: 5rem; display: block; margin-bottom: 16px; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 12px; }
+    .hero p { font-size: 1.1rem; color: #666; margin-bottom: 32px; }
+    .nav-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 40px; }
+    .nav-card { text-decoration: none; color: var(--text); }
+    .nav-card .card { text-align: center; padding: 32px 20px; transition: transform 0.2s; }
+    .nav-card .card:hover { transform: translateY(-4px); }
+    .nav-card .card .emoji { font-size: 3rem; display: block; margin-bottom: 12px; }
+    .nav-card .card h2 { font-size: 1.2rem; margin-bottom: 8px; }
+    .nav-card .card p { font-size: 0.9rem; color: #666; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">🍳 美食小厨</a>
+    <a href="ingredients.html">食材库</a>
+    <a href="recipes.html">菜谱</a>
+    <a href="share.html">分享</a>
+  </nav>
+  <main>
+    <div class="hero">
+      <span class="big-emoji">👨‍🍳</span>
+      <h1>欢迎来到美食小厨！</h1>
+      <p>探索食材、学习做法、分享你的美食故事</p>
+      <div class="nav-cards">
+        <a href="ingredients.html" class="nav-card">
+          <div class="card">
+            <span class="emoji">🥦</span>
+            <h2>食材库</h2>
+            <p>认识各种常见食材，了解它们的特点和用途</p>
+          </div>
+        </a>
+        <a href="recipes.html" class="nav-card">
+          <div class="card">
+            <span class="emoji">📖</span>
+            <h2>菜谱</h2>
+            <p>学习家常菜做法，动画演示每个步骤</p>
+          </div>
+        </a>
+        <a href="share.html" class="nav-card">
+          <div class="card">
+            <span class="emoji">📸</span>
+            <h2>美食分享</h2>
+            <p>晒出你的厨艺，和大家一起交流</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

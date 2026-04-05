@@ -1,0 +1,419 @@
+{
+  "ingredients": [
+    { "id": "tomato", "name": "番茄", "emoji": "🍅", "category": "蔬菜", "note": "酸甜多汁，炒菜煲汤皆宜" },
+    { "id": "egg", "name": "鸡蛋", "emoji": "🥚", "category": "蛋奶", "note": "营养丰富，百搭食材" },
+    { "id": "pork", "name": "猪肉", "emoji": "🥩", "category": "肉类", "note": "鲜嫩多汁，适合多种烹饪方式" },
+    { "id": "chicken", "name": "鸡肉", "emoji": "🍗", "category": "肉类", "note": "低脂高蛋白，清淡鲜美" },
+    { "id": "beef", "name": "牛肉", "emoji": "🥩", "category": "肉类", "note": "富含蛋白质，口感醇厚" },
+    { "id": "fish", "name": "鱼", "emoji": "🐟", "category": "海鲜", "note": "鲜嫩细腻，富含Omega-3" },
+    { "id": "shrimp", "name": "虾", "emoji": "🦐", "category": "海鲜", "note": "鲜甜弹牙，营养丰富" },
+    { "id": "crab", "name": "螃蟹", "emoji": "🦀", "category": "海鲜", "note": "鲜美肥嫩，秋季最佳" },
+    { "id": "carrot", "name": "胡萝卜", "emoji": "🥕", "category": "蔬菜", "note": "甜脆爽口，富含维生素A" },
+    { "id": "potato", "name": "土豆", "emoji": "🥔", "category": "蔬菜", "note": "百搭淀粉类，炒炖炸均可" },
+    { "id": "onion", "name": "洋葱", "emoji": "🧅", "category": "蔬菜", "note": "甜香浓郁，炒熟后更甜" },
+    { "id": "spinach", "name": "菠菜", "emoji": "🥬", "category": "蔬菜", "note": "嫩绿清甜，富含铁质" },
+    { "id": "mushroom", "name": "香菇", "emoji": "🍄", "category": "蔬菜", "note": "鲜香浓郁，增加汤底鲜味" },
+    { "id": "eggplant", "name": "茄子", "emoji": "🍆", "category": "蔬菜", "note": "软糯吸味，红烧清炒皆宜" },
+    { "id": "cucumber", "name": "黄瓜", "emoji": "🥒", "category": "蔬菜", "note": "清爽脆嫩，凉拌炒菜均可" },
+    { "id": "cabbage", "name": "白菜", "emoji": "🥦", "category": "蔬菜", "note": "清甜爽口，炖汤炒菜皆宜" },
+    { "id": "broccoli", "name": "西兰花", "emoji": "🥦", "category": "蔬菜", "note": "营养丰富，清炒蒜蓉最香" },
+    { "id": "pepper", "name": "青椒", "emoji": "🫑", "category": "蔬菜", "note": "清脆微辣，炒肉提色增香" },
+    { "id": "corn", "name": "玉米", "emoji": "🌽", "category": "蔬菜", "note": "香甜软糯，煮汤炒菜皆宜" },
+    { "id": "lotus_root", "name": "莲藕", "emoji": "🪷", "category": "蔬菜", "note": "脆嫩清甜，炖汤爽口" },
+    { "id": "tofu", "name": "豆腐", "emoji": "🫘", "category": "豆制品", "note": "嫩滑细腻，植物蛋白来源" },
+    { "id": "tofu_skin", "name": "豆皮", "emoji": "🫘", "category": "豆制品", "note": "韧劲十足，卤煮炒均可" },
+    { "id": "soybean", "name": "黄豆", "emoji": "🫘", "category": "豆制品", "note": "植物蛋白之王，炖汤营养高" },
+    { "id": "rice", "name": "大米", "emoji": "🍚", "category": "主食", "note": "主食之王，软糯香甜" },
+    { "id": "noodle", "name": "面条", "emoji": "🍜", "category": "主食", "note": "劲道爽滑，百搭各种汤底" },
+    { "id": "dumpling_skin", "name": "饺子皮", "emoji": "🥟", "category": "主食", "note": "包饺子必备，薄厚均可" },
+    { "id": "bread", "name": "馒头", "emoji": "🍞", "category": "主食", "note": "松软香甜，北方主食代表" },
+    { "id": "garlic", "name": "大蒜", "emoji": "🧄", "category": "调料", "note": "提香去腥，必备调味料" },
+    { "id": "ginger", "name": "生姜", "emoji": "🫚", "category": "调料", "note": "去腥增香，暖胃驱寒" },
+    { "id": "soy_sauce", "name": "酱油", "emoji": "🫙", "category": "调料", "note": "增色提鲜，咸香醇厚" },
+    { "id": "vinegar", "name": "醋", "emoji": "🍶", "category": "调料", "note": "酸爽开胃，解腻提味" },
+    { "id": "chili", "name": "辣椒", "emoji": "🌶️", "category": "调料", "note": "增辣提味，开胃下饭" },
+    { "id": "salt", "name": "盐", "emoji": "🧂", "category": "调料", "note": "百味之首，调味基础" },
+    { "id": "sugar", "name": "糖", "emoji": "🍬", "category": "调料", "note": "提鲜增甜，平衡咸味" },
+    { "id": "oyster_sauce", "name": "蚝油", "emoji": "🫙", "category": "调料", "note": "鲜甜浓郁，炒菜提鲜神器" },
+    { "id": "sesame_oil", "name": "香油", "emoji": "🫙", "category": "调料", "note": "浓香四溢，点睛之笔" },
+    { "id": "milk", "name": "牛奶", "emoji": "🥛", "category": "蛋奶", "note": "香浓醇厚，补钙佳品" },
+    { "id": "butter", "name": "黄油", "emoji": "🧈", "category": "蛋奶", "note": "奶香浓郁，烘焙必备" },
+    { "id": "wood_ear", "name": "木耳", "emoji": "🍄", "category": "蔬菜", "note": "脆嫩爽口，补血养颜" },
+    { "id": "spring_onion", "name": "葱", "emoji": "🌿", "category": "调料", "note": "提香增色，炒菜必备" }
+  ],
+  "recipes": [
+    {
+      "id": "tomato-egg",
+      "name": "番茄炒鸡蛋",
+      "emoji": "🍅🥚",
+      "difficulty": "简单",
+      "time": "15分钟",
+      "ingredients": [
+        {"name":"番茄","amount":"2个(约300g)"},
+        {"name":"鸡蛋","amount":"3个"},
+        {"name":"盐","amount":"3g"},
+        {"name":"糖","amount":"5g"},
+        {"name":"食用油","amount":"30ml"}
+      ],
+      "steps": [
+        { "emoji": "🔪", "text": "番茄切块，鸡蛋打散加少许盐" },
+        { "emoji": "🍳", "text": "热锅冷油，倒入蛋液炒至凝固盛出" },
+        { "emoji": "🔥", "text": "再加油，下番茄翻炒出汁" },
+        { "emoji": "🥚", "text": "倒入炒好的鸡蛋，加盐和少许糖" },
+        { "emoji": "✨", "text": "翻炒均匀，出锅装盘！" }
+      ]
+    },
+    {
+      "id": "braised-pork",
+      "name": "红烧肉",
+      "emoji": "🥩",
+      "difficulty": "中等",
+      "time": "60分钟",
+      "ingredients": [
+        {"name":"五花肉","amount":"500g"},
+        {"name":"酱油","amount":"30ml"},
+        {"name":"糖","amount":"20g"},
+        {"name":"料酒","amount":"20ml"},
+        {"name":"生姜","amount":"3片"},
+        {"name":"大葱","amount":"2段"}
+      ],
+      "steps": [
+        { "emoji": "🔪", "text": "五花肉切块，冷水下锅焯水去腥" },
+        { "emoji": "🍬", "text": "锅中放糖，小火炒出焦糖色" },
+        { "emoji": "🥩", "text": "下肉块翻炒，裹上焦糖色" },
+        { "emoji": "🫙", "text": "加酱油、料酒、姜片，加水没过肉" },
+        { "emoji": "⏰", "text": "大火烧开转小火焖40分钟" },
+        { "emoji": "✨", "text": "大火收汁，色泽红亮即可出锅！" }
+      ]
+    },
+    {
+      "id": "potato-shreds",
+      "name": "醋溜土豆丝",
+      "emoji": "🥔",
+      "difficulty": "简单",
+      "time": "10分钟",
+      "ingredients": [
+        {"name":"土豆","amount":"2个(约400g)"},
+        {"name":"醋","amount":"15ml"},
+        {"name":"盐","amount":"3g"},
+        {"name":"干辣椒","amount":"3根"},
+        {"name":"大蒜","amount":"3瓣"},
+        {"name":"食用油","amount":"20ml"}
+      ],
+      "steps": [
+        { "emoji": "🔪", "text": "土豆切细丝，泡水去淀粉" },
+        { "emoji": "💧", "text": "捞出土豆丝沥干水分" },
+        { "emoji": "🔥", "text": "热油爆香蒜末和干辣椒" },
+        { "emoji": "🥔", "text": "下土豆丝大火翻炒2分钟" },
+        { "emoji": "🍶", "text": "加盐和醋，翻炒均匀出锅！" }
+      ]
+    },
+    {
+      "id": "egg-fried-rice",
+      "name": "蛋炒饭",
+      "emoji": "🍳🍚",
+      "difficulty": "简单",
+      "time": "10分钟",
+      "ingredients": [
+        {"name":"米饭","amount":"2碗(约400g)"},
+        {"name":"鸡蛋","amount":"2个"},
+        {"name":"葱","amount":"2根"},
+        {"name":"盐","amount":"3g"},
+        {"name":"酱油","amount":"10ml"},
+        {"name":"食用油","amount":"20ml"}
+      ],
+      "steps": [
+        { "emoji": "🥚", "text": "鸡蛋打散，葱切葱花" },
+        { "emoji": "🍳", "text": "热锅热油，倒入蛋液快速翻炒" },
+        { "emoji": "🍚", "text": "下隔夜米饭，用铲子压散" },
+        { "emoji": "🔥", "text": "大火翻炒，让米饭粒粒分明" },
+        { "emoji": "✨", "text": "加盐、酱油、葱花，翻炒出锅！" }
+      ]
+    },
+    {
+      "id": "mapo-tofu",
+      "name": "麻婆豆腐",
+      "emoji": "🫘🌶️",
+      "difficulty": "中等",
+      "time": "20分钟",
+      "ingredients": [
+        {"name":"豆腐","amount":"400g"},
+        {"name":"猪肉末","amount":"100g"},
+        {"name":"豆瓣酱","amount":"20g"},
+        {"name":"花椒","amount":"1g"},
+        {"name":"大蒜","amount":"4瓣"},
+        {"name":"生姜","amount":"3片"},
+        {"name":"葱","amount":"2根"}
+      ],
+      "steps": [
+        { "emoji": "🔪", "text": "豆腐切小块，焯水去豆腥味" },
+        { "emoji": "🔥", "text": "热油炒香豆瓣酱至出红油" },
+        { "emoji": "🥩", "text": "下肉末炒散，加蒜末姜末爆香" },
+        { "emoji": "💧", "text": "加适量水烧开，放入豆腐轻轻推匀" },
+        { "emoji": "🫙", "text": "加酱油、盐调味，水淀粉勾芡" },
+        { "emoji": "✨", "text": "撒花椒粉和葱花，出锅！" }
+      ]
+    },
+    {
+      "id": "kung-pao-chicken",
+      "name": "宫保鸡丁",
+      "emoji": "🍗🌶️",
+      "difficulty": "中等",
+      "time": "25分钟",
+      "ingredients": [
+        {"name":"鸡胸肉","amount":"300g"},
+        {"name":"花生","amount":"50g"},
+        {"name":"干辣椒","amount":"5根"},
+        {"name":"花椒","amount":"1g"},
+        {"name":"葱","amount":"2根"},
+        {"name":"姜","amount":"3片"},
+        {"name":"蒜","amount":"3瓣"},
+        {"name":"酱油","amount":"15ml"},
+        {"name":"醋","amount":"10ml"},
+        {"name":"糖","amount":"10g"}
+      ],
+      "steps": [
+        { "emoji": "🔪", "text": "鸡胸肉切丁，加酱油、淀粉腌制10分钟" },
+        { "emoji": "🥜", "text": "花生炸至金黄捞出备用" },
+        { "emoji": "🌶️", "text": "热油爆香干辣椒和花椒" },
+        { "emoji": "🍗", "text": "下鸡丁大火翻炒至变色" },
+        { "emoji": "🫙", "text": "加入调好的酱汁（酱油+醋+糖+淀粉）" },
+        { "emoji": "✨", "text": "倒入花生翻炒均匀，出锅！" }
+      ]
+    },
+    {
+      "id": "steamed-fish",
+      "name": "清蒸鲈鱼",
+      "emoji": "🐟",
+      "difficulty": "简单",
+      "time": "20分钟",
+      "ingredients": [
+        {"name":"鲈鱼","amount":"1条(约600g)"},
+        {"name":"生姜","amount":"5片"},
+        {"name":"葱","amount":"3根"},
+        {"name":"酱油","amount":"20ml"},
+        {"name":"香油","amount":"5ml"},
+        {"name":"食用油","amount":"30ml"}
+      ],
+      "steps": [
+        { "emoji": "🔪", "text": "鲈鱼处理干净，两面划刀，姜片塞入鱼腹" },
+        { "emoji": "🌿", "text": "鱼身上铺姜丝，盘底垫葱段" },
+        { "emoji": "♨️", "text": "水开后上锅蒸8分钟，关火焖2分钟" },
+        { "emoji": "💧", "text": "倒掉蒸出的腥水，铺上新葱丝" },
+        { "emoji": "🔥", "text": "淋上蒸鱼豉油，浇上烧热的滚油" },
+        { "emoji": "✨", "text": "鱼肉嫩滑，鲜香扑鼻，上桌！" }
+      ]
+    },
+    {
+      "id": "garlic-shrimp",
+      "name": "蒜蓉粉丝蒸虾",
+      "emoji": "🦐🧄",
+      "difficulty": "简单",
+      "time": "20分钟",
+      "ingredients": [
+        {"name":"大虾","amount":"500g"},
+        {"name":"粉丝","amount":"50g"},
+        {"name":"大蒜","amount":"1头"},
+        {"name":"生抽","amount":"15ml"},
+        {"name":"香油","amount":"5ml"},
+        {"name":"葱","amount":"2根"}
+      ],
+      "steps": [
+        { "emoji": "🦐", "text": "大虾开背去虾线，粉丝泡软铺盘底" },
+        { "emoji": "🧄", "text": "大蒜剁成蒜蓉，一半生蒜一半炸至金黄" },
+        { "emoji": "🫙", "text": "混合蒜蓉加生抽、香油调成酱汁" },
+        { "emoji": "🥄", "text": "将蒜蓉酱铺在虾背上" },
+        { "emoji": "♨️", "text": "水开后蒸6-8分钟" },
+        { "emoji": "✨", "text": "撒葱花，淋热油，香气四溢！" }
+      ]
+    },
+    {
+      "id": "braised-eggplant",
+      "name": "红烧茄子",
+      "emoji": "🍆",
+      "difficulty": "简单",
+      "time": "20分钟",
+      "ingredients": [
+        {"name":"茄子","amount":"2根(约400g)"},
+        {"name":"大蒜","amount":"4瓣"},
+        {"name":"生姜","amount":"3片"},
+        {"name":"酱油","amount":"15ml"},
+        {"name":"糖","amount":"5g"},
+        {"name":"淀粉","amount":"10g"},
+        {"name":"食用油","amount":"40ml"}
+      ],
+      "steps": [
+        { "emoji": "🔪", "text": "茄子切滚刀块，撒盐腌10分钟挤去水分" },
+        { "emoji": "🍳", "text": "热油将茄子煎至金黄软糯" },
+        { "emoji": "🧄", "text": "留底油爆香蒜末姜末" },
+        { "emoji": "🍆", "text": "下茄子翻炒，加酱油、糖、少量水" },
+        { "emoji": "⏰", "text": "中火焖3分钟入味" },
+        { "emoji": "✨", "text": "水淀粉勾芡，出锅撒葱花！" }
+      ]
+    },
+    {
+      "id": "beef-noodle",
+      "name": "红烧牛肉面",
+      "emoji": "🍜🥩",
+      "difficulty": "中等",
+      "time": "90分钟",
+      "ingredients": [
+        {"name":"牛腩","amount":"500g"},
+        {"name":"面条","amount":"200g"},
+        {"name":"番茄","amount":"2个"},
+        {"name":"豆瓣酱","amount":"20g"},
+        {"name":"生姜","amount":"3片"},
+        {"name":"大葱","amount":"2段"},
+        {"name":"八角","amount":"2个"},
+        {"name":"酱油","amount":"20ml"}
+      ],
+      "steps": [
+        { "emoji": "🔪", "text": "牛腩切块，冷水焯水去血沫" },
+        { "emoji": "🔥", "text": "热油炒香豆瓣酱、姜片、葱段、八角" },
+        { "emoji": "🥩", "text": "下牛腩翻炒，加酱油上色" },
+        { "emoji": "🍅", "text": "加番茄块翻炒，加热水没过食材" },
+        { "emoji": "⏰", "text": "大火烧开转小火炖60分钟至软烂" },
+        { "emoji": "🍜", "text": "另煮面条，捞入碗中浇上牛肉汤，摆上牛腩！" }
+      ]
+    },
+    {
+      "id": "dumplings",
+      "name": "猪肉白菜饺子",
+      "emoji": "🥟",
+      "difficulty": "中等",
+      "time": "60分钟",
+      "ingredients": [
+        {"name":"饺子皮","amount":"500g"},
+        {"name":"猪肉末","amount":"300g"},
+        {"name":"白菜","amount":"400g"},
+        {"name":"葱","amount":"2根"},
+        {"name":"姜","amount":"3片"},
+        {"name":"酱油","amount":"15ml"},
+        {"name":"香油","amount":"10ml"},
+        {"name":"盐","amount":"5g"}
+      ],
+      "steps": [
+        { "emoji": "🥬", "text": "白菜切碎，加盐腌出水分后挤干" },
+        { "emoji": "🥩", "text": "猪肉末加酱油、姜末、香油搅拌上劲" },
+        { "emoji": "🥄", "text": "混合白菜和肉末，加葱花拌匀成馅" },
+        { "emoji": "🥟", "text": "取饺子皮包入馅料，捏紧封口" },
+        { "emoji": "💧", "text": "水开下饺子，点三次冷水" },
+        { "emoji": "✨", "text": "饺子浮起鼓胀即熟，捞出蘸醋吃！" }
+      ]
+    },
+    {
+      "id": "sweet-sour-pork",
+      "name": "糖醋里脊",
+      "emoji": "🥩🍬",
+      "difficulty": "中等",
+      "time": "30分钟",
+      "ingredients": [
+        {"name":"猪里脊","amount":"300g"},
+        {"name":"番茄酱","amount":"30g"},
+        {"name":"醋","amount":"20ml"},
+        {"name":"糖","amount":"25g"},
+        {"name":"淀粉","amount":"30g"},
+        {"name":"鸡蛋","amount":"1个"},
+        {"name":"食用油","amount":"500ml"}
+      ],
+      "steps": [
+        { "emoji": "🔪", "text": "里脊肉切条，加盐、鸡蛋、淀粉抓匀" },
+        { "emoji": "🍳", "text": "油温六成热，下肉条炸至金黄捞出" },
+        { "emoji": "🔥", "text": "油温升高，复炸30秒至外酥里嫩" },
+        { "emoji": "🫙", "text": "锅留底油，加番茄酱、醋、糖炒成酱汁" },
+        { "emoji": "🥩", "text": "倒入炸好的里脊快速翻炒裹汁" },
+        { "emoji": "✨", "text": "酸甜可口，外酥里嫩，出锅！" }
+      ]
+    },
+    {
+      "id": "stir-fry-broccoli",
+      "name": "蒜蓉西兰花",
+      "emoji": "🥦🧄",
+      "difficulty": "简单",
+      "time": "10分钟",
+      "ingredients": [
+        {"name":"西兰花","amount":"400g"},
+        {"name":"大蒜","amount":"5瓣"},
+        {"name":"盐","amount":"3g"},
+        {"name":"蚝油","amount":"15ml"},
+        {"name":"食用油","amount":"20ml"}
+      ],
+      "steps": [
+        { "emoji": "🔪", "text": "西兰花切小朵，大蒜切末" },
+        { "emoji": "💧", "text": "西兰花焯水1分钟，捞出过凉水保持翠绿" },
+        { "emoji": "🔥", "text": "热油爆香蒜末至金黄" },
+        { "emoji": "🥦", "text": "下西兰花大火翻炒1分钟" },
+        { "emoji": "✨", "text": "加盐和蚝油翻炒均匀，出锅！" }
+      ]
+    },
+    {
+      "id": "hot-pot",
+      "name": "番茄牛肉锅",
+      "emoji": "🍲",
+      "difficulty": "简单",
+      "time": "40分钟",
+      "ingredients": [
+        {"name":"牛肉片","amount":"300g"},
+        {"name":"番茄","amount":"2个(约300g)"},
+        {"name":"土豆","amount":"1个(约200g)"},
+        {"name":"白菜","amount":"200g"},
+        {"name":"豆腐","amount":"200g"},
+        {"name":"葱","amount":"2根"},
+        {"name":"姜","amount":"3片"}
+      ],
+      "steps": [
+        { "emoji": "🍅", "text": "番茄切块，热油炒出红汤底" },
+        { "emoji": "💧", "text": "加足量热水，放姜片烧开" },
+        { "emoji": "🥔", "text": "下土豆块煮10分钟至软" },
+        { "emoji": "🥬", "text": "依次放入豆腐、白菜煮熟" },
+        { "emoji": "🥩", "text": "最后下牛肉片，变色即熟" },
+        { "emoji": "✨", "text": "加盐调味，热腾腾上桌！" }
+      ]
+    },
+    {
+      "id": "scrambled-egg-cucumber",
+      "name": "黄瓜炒鸡蛋",
+      "emoji": "🥒🥚",
+      "difficulty": "简单",
+      "time": "10分钟",
+      "ingredients": [
+        {"name":"黄瓜","amount":"2根(约300g)"},
+        {"name":"鸡蛋","amount":"2个"},
+        {"name":"大蒜","amount":"3瓣"},
+        {"name":"盐","amount":"3g"},
+        {"name":"食用油","amount":"20ml"}
+      ],
+      "steps": [
+        { "emoji": "🔪", "text": "黄瓜切片，鸡蛋打散加盐" },
+        { "emoji": "🍳", "text": "热油炒鸡蛋至凝固盛出" },
+        { "emoji": "🧄", "text": "锅留底油爆香蒜片" },
+        { "emoji": "🥒", "text": "下黄瓜大火翻炒1分钟" },
+        { "emoji": "✨", "text": "倒入鸡蛋，加盐翻炒出锅！" }
+      ]
+    },
+    {
+      "id": "cold-noodle",
+      "name": "麻酱凉面",
+      "emoji": "🍜",
+      "difficulty": "简单",
+      "time": "15分钟",
+      "ingredients": [
+        {"name":"面条","amount":"200g"},
+        {"name":"芝麻酱","amount":"40g"},
+        {"name":"黄瓜","amount":"1根"},
+        {"name":"胡萝卜","amount":"半根"},
+        {"name":"醋","amount":"15ml"},
+        {"name":"酱油","amount":"10ml"},
+        {"name":"香油","amount":"5ml"},
+        {"name":"大蒜","amount":"3瓣"}
+      ],
+      "steps": [
+        { "emoji": "🍜", "text": "面条煮熟，捞出过凉水，淋香油拌散" },
+        { "emoji": "🔪", "text": "黄瓜、胡萝卜切细丝备用" },
+        { "emoji": "🥄", "text": "芝麻酱加温水、醋、酱油、蒜末调成酱汁" },
+        { "emoji": "🥗", "text": "面条铺上蔬菜丝" },
+        { "emoji": "✨", "text": "浇上麻酱汁，拌匀即食！" }
+      ]
+    }
+  ]
+}
